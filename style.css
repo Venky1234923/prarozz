@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(0,0,0,0.7);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: orange;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* SEARCH */
+.search-box input {
+    padding: 6px;
+    border: none;
+}
+
+.search-box button {
+    background: orange;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    padding: 100px 50px;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.pexels.com/photos/268533/pexels-photo-268533.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500');
+    background-size: cover;
+    background-position: center;
+}
+
+/* TEXT */
+.content {
+    max-width: 500px;
+}
+
+.content h1 {
+    font-size: 40px;
+}
+
+.content h1 span {
+    color: orange;
+}
+
+.content p {
+    margin: 20px 0;
+}
+
+/* BUTTON */
+.join-btn {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* LOGIN CARD */
+.login-card {
+    background: rgba(0,0,0,0.7);
+    padding: 25px;
+    border-radius: 10px;
+    width: 260px;
+    backdrop-filter: blur(10px);
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.login-card input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border: none;
+}
+
+.login-btn {
+    width: 100%;
+    background: orange;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.login-card span {
+    color: orange;
+    cursor: pointer;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.social-icons i {
+    margin: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: orange;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .login-card {
+        margin-top: 20px;
+    }
+}
